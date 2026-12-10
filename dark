@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>In the Darkness</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #08080a;
+            color: #e2e2e8;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Georgia', serif;
+            overflow: hidden;
+            padding: 20px;
+        }
+
+        .message {
+            font-size: clamp(1.4rem, 4vw, 2.5rem);
+            letter-spacing: 0.08em;
+            text-align: center;
+            opacity: 0;
+            animation: fadeIn 3.5s ease-in-out forwards;
+            text-shadow: 0 0 18px rgba(255, 255, 255, 0.15);
+            user-select: none;
+        }
+
+        @keyframes fadeIn {
+            0% {
+                opacity: 0;
+                transform: translateY(8px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="message">Don't stay too long in the darkness</div>
+</body>
+</html>
